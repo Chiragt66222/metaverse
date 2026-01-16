@@ -1,0 +1,214 @@
+/* ---------- GLOBAL STYLING ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #000b17;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* ---------- GENERAL UI ELEMENTS ---------- */
+
+.btn {
+  background: #007bff;
+  padding: 7px 13px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+input, select {
+  padding: 8px;
+  width: 100%;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #1f2a37;
+  background: #0b1623;
+  color: white;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* ---------- AUTH FORMS ---------- */
+
+.auth-box {
+  width: 360px;
+  background: rgba(255,255,255,0.06);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.auth-box h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.auth-box form > div {
+  margin-bottom: 16px;
+}
+
+/* ---------- CHAT BOX ---------- */
+
+.chat-box {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 260px;
+  height: 280px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.chat-box h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 6px;
+}
+
+.chat-list {
+  overflow-y: auto;
+  height: 180px;
+  margin-top: 10px;
+  padding-right: 6px;
+}
+
+.chat-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.chat-list::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 4px;
+}
+
+.chat-input {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 7px;
+  border-radius: 8px;
+  background: #09121c;
+  border: 1px solid #1c2a3a;
+  color: white;
+}
+
+.chat-input button {
+  padding: 7px 10px;
+  border-radius: 8px;
+}
+
+/* ---------- SIDEBAR (AVATAR SETTINGS) ---------- */
+
+.sidebar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 280px;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(6px);
+}
+
+.sidebar h3 {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.sidebar label {
+  font-size: 14px;
+  margin: 6px 0 4px;
+  display: block;
+  color: #cfd8e3;
+}
+
+.sidebar input[type="color"] {
+  height: 35px;
+  padding: 3px;
+  border-radius: 8px;
+}
+
+.sidebar button {
+  margin-top: 12px;
+  width: 100%;
+}
+
+/* ---------- TOP LEFT HINT TEXT ---------- */
+
+.hint-text {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  font-size: 13px;
+  color: #94a3b8;
+  background: rgba(0,0,0,0.35);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* ---------- NAME TAGS ABOVE PLAYERS ---------- */
+
+.nameplate {
+  position: absolute;
+  color: white;
+  background: rgba(0,0,0,0.6);
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+/* ---------- SPEECH BUBBLES ---------- */
+
+.speech-bubble {
+  position: absolute;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  pointer-events: none;
+  max-width: 150px;
+  backdrop-filter: blur(5px);
+}
+
+.nameplate {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 13px;
+  pointer-events: none;
+  white-space: nowrap;
+}
